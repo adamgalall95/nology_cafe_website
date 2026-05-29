@@ -1,0 +1,84 @@
+@use '../partials/colors';
+@use '../partials/fonts';
+
+.reviews{
+    height: 100vh;
+    width: 100%;
+    background-color: colors.$pink-orange;
+
+    display: flex;
+    flex-direction: column;
+
+    h1{
+        height: 10vh;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+
+        font-family: fonts.$font-display;
+        font-size: 3em;
+        color: white;
+
+    }
+    article{
+        height: 90vh;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        
+
+        column-gap: 5%;
+        
+        .review-box{
+                    width: 40%;
+                    height: 40%;
+                    border: 2px solid;
+                    border-color: white;
+        }
+    }
+    footer{
+        height: 10vh;
+        background-color: colors.$light-green;
+        color: white;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding-right: 5em;
+        padding-left: 5em;
+
+
+        .footer-left{
+                    display: flex;
+                    flex-direction: row;
+                    
+                    gap: 0.5em;
+
+                    i {
+                        align-content: center;
+                        transform: scaleX(-1);
+                        font-size: 2em;
+                    }
+
+                    p {
+                        font-size: 1em;
+                        font-family: fonts.$font-body;
+                        
+                        padding-top: 0.5em;
+                    }
+        }
+
+        .footer-right{
+                    display: flex;
+                    flex-direction: row;
+                    align-content: center;
+
+                    font-size: 2em;
+        }
+
+    }
+}
