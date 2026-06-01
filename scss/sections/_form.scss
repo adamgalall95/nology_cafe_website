@@ -1,0 +1,52 @@
+@use '../partials/colors';
+@use '../partials/fonts';
+
+.form-page {
+    height: 100vh;
+    width: 100%;
+    background-color: colors.$dark-green;
+    display: flex;
+
+        .left-box {
+            flex: 1;
+            background-color: colors.$dark-green;
+            
+            display: flex;
+            flex-direction: column;
+            align-items:flex-start;
+
+            padding-left: 10%;
+
+            h2{
+                height: 20%;
+
+                font-family: fonts.$font-display;
+                font-size: 3em;
+                color: white;
+            }
+            .form{
+                height: 80%;
+
+                display: flex;
+                flex-direction: column;
+                align-items:flex-start;
+
+
+                font-family: fonts.$font-body;
+                font-size: 1.25em;
+                font-weight: bold;
+                color: white
+
+            }
+
+        }
+        .right-box {
+            flex: 1;
+            
+            background-image: url('../../assests/hero_image.jpg');
+            background-size: cover;
+            background-position: center;
+            padding-right: 10%;
+
+        }
+}   

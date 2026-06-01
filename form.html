@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="form-page">
+    <div class="left-box">
+        <h2>Form Registration</h2>
+        <form class="form" id="registration form" style="width: min-content">
+            <div>
+                <label for="FirstName">First Name: </label>
+                <input type="text" id="FirstName" name="firstname" required>
+            </div>
+            <br />
+            <div>
+                <label for="EmallAddress">Emall address:</label>
+                <input type="email" id="EmallAddress" name="emailaddress" required>
+            </div>
+            <br />
+            <div>
+                <label for="Topic">Topic:</label>
+                <select id="Topic" name="topic" required>
+                    <option value="" disabled selected>Please select a topic</option>
+                    <option value="Booking">Booking</option>
+                    <option value="Online orders">Online order</option>
+                    <option value="Complaints">Complaints</option>
+                </select>
+            </div>
+            <br />
+            <div>
+                <label for="Message">Message:</label>
+                <textarea id="Message" name="message" rows="5" cols="40" required></textarea>
+            </div>
+            <br />
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <div class="right-box"></div>
+</body>
+</html>
