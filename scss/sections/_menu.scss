@@ -2,7 +2,105 @@
 @use '../partials/fonts';
 
 .menu{
-    height: 100vh;
-    width: 100%;
     background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    h1{
+        height: 10vh;
+
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+
+        font-family: fonts.$font-display;
+        font-size: 3em;
+        color: colors.$pink-orange;
+    }
+
+
+    details{
+        width: 85%;
+
+        display: flex;
+        flex-direction: column;
+
+        margin-bottom: 2em;
+        background-color: colors.$pink-light;
+
+        summary{
+            padding: 1em;
+        }
+      
+
+        article{
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            row-gap: 1.25em;
+
+            padding-top: 1em;
+            padding-bottom: 1em;
+
+            background-color: white;
+
+            .menu-item{
+                width: 30%;
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+
+                padding: 1em;
+                background-color: colors.$pink-light;
+
+                img{
+                    width: 100%;
+                }
+
+                h2{
+                    width: 100%;
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: center;
+                    align-items: center;
+
+                    font-family: fonts.$font-body;
+                    font-size: 1.1em;
+                    
+                }
+
+                .menu-item-details{
+                    width: 100%;
+
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: center;
+                    flex-wrap: wrap;
+                    
+                    font-family: fonts.$font-body;
+                    font-size: 0.75em;
+                    row-gap: 1em;
+                    column-gap: 2em;
+
+                    .tag{
+                       display: flex;
+                       flex-direction: row;
+                       gap: 0.4em;
+                       
+                       i{
+                        color: colors.$dark-green;
+                        font-size: 1.25em;
+                       }
+                    }
+                }
+
+            }
+        }
+    }
 }
