@@ -15,6 +15,9 @@
         display: flex;
         flex-direction: row;
         justify-content: center;
+        align-items: center;
+
+        margin-bottom: 0;
 
         font-family: fonts.$font-display;
         font-size: 3em;
@@ -22,7 +25,7 @@
 
     }
     article{
-        height: 90vh;
+        height: 80vh;
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
@@ -37,6 +40,72 @@
                     height: 40%;
                     border: 2px solid;
                     border-color: white;
+                    
+                    /* 80% of parent height */
+                    .top-section {
+                        height: 80%;
+                        display: flex;
+
+                                /* icon in first box: top-right */
+                                .icon-left {
+                                    width: 10%;
+                                    display: flex;
+                                    justify-content: end;
+                                    align-items: flex-start;
+
+                                    padding: 1rem;
+                                }
+
+                                /* icon in third box: bottom-left */
+                                .icon-right {
+                                    width: 10%;
+                                    display: flex;
+                                    justify-content: start;
+                                    align-items: flex-end;
+
+                                    padding: 1rem;
+                                }
+                                /* 80% width */
+                                .content {
+                                    width: 80%;
+
+                                    display: flex;
+                                    align-items: center;
+                                    text-align: center;
+
+                                    padding: 1rem;
+                                    
+                                    font-family: fonts.$font-body;
+                                    font-weight: bold;
+                                    font-style: italic;
+                                    font-size: 1em;
+                                    color: colors.$pale-black;
+                                }
+                    }
+
+                    /* 20% of parent height */
+                    .bottom-section {
+                        height: 20%;
+
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: flex-end;
+
+                        padding: 1rem;
+                        box-sizing: border-box;
+
+                        font-family: fonts.$font-body;
+                        font-size: 0.75em;
+                        color: colors.$pale-black;
+
+                                    .name {
+                                        align-self: flex-end;
+                                    }
+
+                                    .date {
+                                        align-self: flex-end;
+                                    } 
+                    }                   
         }
     }
     footer{
