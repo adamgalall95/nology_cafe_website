@@ -585,6 +585,44 @@ header section .right-box {
   font-size: 2em;
 }
 
+.form-page {
+  height: 100vh;
+  width: 100%;
+  background-color: #689572;
+  display: flex;
+}
+.form-page .left-box {
+  flex: 1;
+  background-color: #689572;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 10%;
+}
+.form-page .left-box h2 {
+  height: 20%;
+  font-family: "Rammetto One", sans-serif;
+  font-size: 3em;
+  color: white;
+}
+.form-page .left-box .form {
+  height: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.25em;
+  font-weight: bold;
+  color: white;
+}
+.form-page .right-box {
+  flex: 1;
+  background-image: url("../../assests/hero_image.jpg");
+  background-size: cover;
+  background-position: center;
+  padding-right: 10%;
+}
+
 * {
   box-sizing: border-box;
 }
