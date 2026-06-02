@@ -6,7 +6,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-
+    font-family: fonts.$font-body;
 
     h1{
         height: 10vh;
@@ -18,7 +18,7 @@
 
 
         font-family: fonts.$font-display;
-        font-size: 3em;
+        font-size: 3rem;
         color: colors.$pink-orange;
     }
 
@@ -29,15 +29,16 @@
         display: flex;
         flex-direction: column;
 
-        margin-bottom: 2em;
+        margin-bottom: 3rem;
         background-color: colors.$pink-light;
 
         summary{
-            padding: 1em;
+            padding: 1.25rem;
+            font-size: 1.25rem;
         }
       
 
-        article{
+        .menu__subsection{
             width: 100%;
             display: flex;
             flex-direction: row;
@@ -45,18 +46,18 @@
             flex-wrap: wrap;
             row-gap: 1.25em;
 
-            padding-top: 1em;
-            padding-bottom: 1em;
+            padding-top: 1rem;
+            padding-bottom: 1rem;
 
             background-color: white;
 
-            .menu-item{
+            .menu__item{
                 width: 30%;
                 display: flex;
                 flex-direction: column;
                 align-items: flex-start;
 
-                padding: 1em;
+                padding: 1rem;
                 background-color: colors.$pink-light;
 
                 img{
@@ -71,11 +72,11 @@
                     align-items: center;
 
                     font-family: fonts.$font-body;
-                    font-size: 1.1em;
+                    font-size: 1rem;
                     
                 }
 
-                .menu-item-details{
+                &__tags{
                     width: 100%;
 
                     display: flex;
@@ -84,14 +85,14 @@
                     flex-wrap: wrap;
                     
                     font-family: fonts.$font-body;
-                    font-size: 0.75em;
-                    row-gap: 1em;
-                    column-gap: 2em;
+                    font-size: 0.75rem;
+                    row-gap: 1rem;
+                    column-gap: 2rem;
 
                     .tag{
                        display: flex;
                        flex-direction: row;
-                       gap: 0.4em;
+                       gap: 0.5rem;
                        
                        i{
                         color: colors.$dark-green;

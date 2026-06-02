@@ -20,11 +20,11 @@
         margin-bottom: 0;
 
         font-family: fonts.$font-display;
-        font-size: 3em;
+        font-size: 3rem;
         color: white;
 
     }
-    article{
+    &__list{
         height: 80vh;
         display: flex;
         flex-direction: row;
@@ -32,83 +32,63 @@
         justify-content: center;
         align-items: center;
         
+        column-gap: 4rem;
+        padding: 4rem   
+    }
+    .review-card{
+        width: 40%;
+        height: 40%;
+        border: 2px solid;
+        border-color: white;
 
-        column-gap: 5%;
-        
-        .review-box{
-                    width: 40%;
-                    height: 40%;
-                    border: 2px solid;
-                    border-color: white;
-                    
-                    /* 80% of parent height */
-                    .top-section {
-                        height: 80%;
-                        display: flex;
+        &__body {
+            height: 80%;
+            display: flex;
+        }
+        &__text{
+            width: 80%;
 
-                                /* icon in first box: top-right */
-                                .icon-left {
-                                    width: 10%;
-                                    display: flex;
-                                    justify-content: end;
-                                    align-items: flex-start;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            
+            font-family: fonts.$font-body;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 1em;
+            color: colors.$pale-black;
+        }
+        &__quote{
+            width: 10%;
+            display: flex;
 
-                                    padding: 1rem;
-                                }
+            padding: 2rem;
 
-                                /* icon in third box: bottom-left */
-                                .icon-right {
-                                    width: 10%;
-                                    display: flex;
-                                    justify-content: start;
-                                    align-items: flex-end;
+            &--right{
+                justify-content: start;
+                align-items: flex-end;
+            }
+            &--right{
+                justify-content: end;
+            }
 
-                                    padding: 1rem;
-                                }
-                                /* 80% width */
-                                .content {
-                                    width: 80%;
+        }
+        &__footer {
+            height: 20%;
 
-                                    display: flex;
-                                    align-items: center;
-                                    text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
 
-                                    padding: 1rem;
-                                    
-                                    font-family: fonts.$font-body;
-                                    font-weight: bold;
-                                    font-style: italic;
-                                    font-size: 1em;
-                                    color: colors.$pale-black;
-                                }
-                    }
+            padding: 2rem;
 
-                    /* 20% of parent height */
-                    .bottom-section {
-                        height: 20%;
-
-                        display: flex;
-                        justify-content: space-between;
-                        align-items: flex-end;
-
-                        padding: 1rem;
-                        box-sizing: border-box;
-
-                        font-family: fonts.$font-body;
-                        font-size: 0.75em;
-                        color: colors.$pale-black;
-
-                                    .name {
-                                        align-self: flex-end;
-                                    }
-
-                                    .date {
-                                        align-self: flex-end;
-                                    } 
-                    }                   
+            font-family: fonts.$font-body;
+            font-size: 0.75rem;
+            color: colors.$pale-black;
         }
     }
-    footer{
+                   
+    .footer{
         height: 10vh;
         background-color: colors.$light-green;
         color: white;
@@ -117,15 +97,15 @@
         flex-direction: row;
         align-items: center;
         justify-content: space-between;
-        padding-right: 5em;
-        padding-left: 5em;
+        padding-right: 5rem;
+        padding-left: 5rem;
 
 
-        .footer-left{
+        &__left{
                     display: flex;
                     flex-direction: row;
                     
-                    gap: 0.5em;
+                    gap: 0.5rem;
 
                     i {
                         align-content: center;
@@ -137,16 +117,16 @@
                         font-size: 1em;
                         font-family: fonts.$font-body;
                         
-                        padding-top: 0.5em;
+                        padding-top: 0.5rem;
                     }
         }
 
-        .footer-right{
+        &__right{
                     display: flex;
                     flex-direction: row;
                     align-content: center;
 
-                    font-size: 2em;
+                    font-size: 2rem;
         }
 
     }
