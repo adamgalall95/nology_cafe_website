@@ -313,74 +313,71 @@ template {
   display: none;
 }
 
-header {
-  height: 100vh;
-  width: 100%;
-}
-header nav {
+.nav {
   height: 10vh;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-right: 5em;
-  padding-left: 5em;
+  padding-right: 5rem;
+  padding-left: 5rem;
 }
-header nav .nav-right {
+.nav__links {
   display: flex;
-  gap: 4em;
+  gap: 4rem;
   font-family: "Open Sans", sans-serif;
   font-weight: bold;
-  font-size: 1em;
+  font-size: 1rem;
   color: #404040;
 }
-header nav .nav-left {
-  font-size: 2.5em;
+.nav__logo {
+  font-size: 2.5rem;
   transform: scaleX(-1);
   color: #FAA196;
 }
-header section {
+
+.header {
   height: 90vh;
   display: flex;
 }
-header section .left-box {
+.header__left {
   flex: 1;
   background-color: #689572;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
-  padding-left: 10%;
+  padding-left: 7rem;
 }
-header section .left-box h1 {
-  margin-top: 10px;
-  margin-bottom: 10px;
+.header__left h1 {
+  margin: 0;
   font-family: "Rammetto One", sans-serif;
-  font-size: 3em;
+  font-size: 3rem;
+  line-height: 1.3;
   color: white;
 }
-header section .left-box h2 {
-  margin-top: 10px;
-  margin-bottom: 10px;
+.header__left h2 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
   font-family: "Open Sans", sans-serif;
-  font-size: 1.25em;
+  font-size: 1.25rem;
   color: white;
 }
-header section .left-box a {
-  margin-top: 10px;
-  display: inline-block;
-  padding: 10px 35px;
+.header__left a {
+  margin-top: 1rem;
+  display: 1rem;
+  padding: 0.5rem 2rem;
   border: solid;
   font-family: "Open Sans", sans-serif;
-  font-size: 1.25em;
+  font-size: 1.25rem;
   font-weight: bold;
   color: white;
 }
-header section .right-box {
+.header__right {
   flex: 1;
   background-image: url("../../assests/hero_image.jpg");
   background-size: cover;
   background-position: center;
-  padding-right: 10%;
+  padding-right: 7rem;
 }
 
 .menu {
@@ -388,6 +385,7 @@ header section .right-box {
   display: flex;
   flex-direction: column;
   align-items: center;
+  font-family: "Open Sans", sans-serif;
 }
 .menu h1 {
   height: 10vh;
@@ -396,67 +394,68 @@ header section .right-box {
   justify-content: center;
   align-items: center;
   font-family: "Rammetto One", sans-serif;
-  font-size: 3em;
+  font-size: 3rem;
   color: #FAA196;
 }
 .menu details {
   width: 85%;
   display: flex;
   flex-direction: column;
-  margin-bottom: 2em;
+  margin-bottom: 3rem;
   background-color: #EBC9C4;
 }
 .menu details summary {
-  padding: 1em;
+  padding: 1.25rem;
+  font-size: 1.25rem;
 }
-.menu details article {
+.menu details .menu__subsection {
   width: 100%;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   flex-wrap: wrap;
   row-gap: 1.25em;
-  padding-top: 1em;
-  padding-bottom: 1em;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
   background-color: white;
 }
-.menu details article .menu-item {
+.menu details .menu__subsection .menu__item {
   width: 30%;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 1em;
+  padding: 1rem;
   background-color: #EBC9C4;
 }
-.menu details article .menu-item img {
+.menu details .menu__subsection .menu__item img {
   width: 100%;
 }
-.menu details article .menu-item h2 {
+.menu details .menu__subsection .menu__item h2 {
   width: 100%;
   display: flex;
   flex-direction: row;
   justify-content: center;
   align-items: center;
   font-family: "Open Sans", sans-serif;
-  font-size: 1.1em;
+  font-size: 1rem;
 }
-.menu details article .menu-item .menu-item-details {
+.menu details .menu__subsection .menu__item__tags {
   width: 100%;
   display: flex;
   flex-direction: row;
   justify-content: center;
   flex-wrap: wrap;
   font-family: "Open Sans", sans-serif;
-  font-size: 0.75em;
-  row-gap: 1em;
-  column-gap: 2em;
+  font-size: 0.75rem;
+  row-gap: 1rem;
+  column-gap: 2rem;
 }
-.menu details article .menu-item .menu-item-details .tag {
+.menu details .menu__subsection .menu__item__tags .tag {
   display: flex;
   flex-direction: row;
-  gap: 0.4em;
+  gap: 0.5rem;
 }
-.menu details article .menu-item .menu-item-details .tag i {
+.menu details .menu__subsection .menu__item__tags .tag i {
   color: #689572;
   font-size: 1.25em;
 }
@@ -476,83 +475,63 @@ header section .right-box {
   align-items: center;
   margin-bottom: 0;
   font-family: "Rammetto One", sans-serif;
-  font-size: 3em;
+  font-size: 3rem;
   color: white;
 }
-.reviews article {
+.reviews__list {
   height: 80vh;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  column-gap: 5%;
+  column-gap: 4rem;
+  padding: 4rem;
 }
-.reviews article .review-box {
+.reviews .review-card {
   width: 40%;
   height: 40%;
   border: 2px solid;
   border-color: white;
-  /* 80% of parent height */
 }
-.reviews article .review-box .top-section {
+.reviews .review-card__body {
   height: 80%;
   display: flex;
-  /* icon in first box: top-right */
 }
-.reviews article .review-box .top-section .icon-left {
-  width: 10%;
-  display: flex;
-  justify-content: end;
-  align-items: flex-start;
-  padding: 1rem;
-}
-.reviews article .review-box .top-section {
-  /* icon in third box: bottom-left */
-}
-.reviews article .review-box .top-section .icon-right {
-  width: 10%;
-  display: flex;
-  justify-content: start;
-  align-items: flex-end;
-  padding: 1rem;
-}
-.reviews article .review-box .top-section {
-  /* 80% width */
-}
-.reviews article .review-box .top-section .content {
+.reviews .review-card__text {
   width: 80%;
   display: flex;
   align-items: center;
   text-align: center;
-  padding: 1rem;
   font-family: "Open Sans", sans-serif;
   font-weight: bold;
   font-style: italic;
   font-size: 1em;
   color: #404040;
 }
-.reviews article .review-box {
-  /* 20% of parent height */
+.reviews .review-card__quote {
+  width: 10%;
+  display: flex;
+  padding: 2rem;
 }
-.reviews article .review-box .bottom-section {
+.reviews .review-card__quote--right {
+  justify-content: start;
+  align-items: flex-end;
+}
+.reviews .review-card__quote--right {
+  justify-content: end;
+}
+.reviews .review-card__footer {
   height: 20%;
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  padding: 1rem;
-  box-sizing: border-box;
+  padding: 2rem;
   font-family: "Open Sans", sans-serif;
-  font-size: 0.75em;
+  font-size: 0.75rem;
   color: #404040;
 }
-.reviews article .review-box .bottom-section .name {
-  align-self: flex-end;
-}
-.reviews article .review-box .bottom-section .date {
-  align-self: flex-end;
-}
-.reviews footer {
+.reviews .footer {
   height: 10vh;
   background-color: #82A289;
   color: white;
@@ -560,29 +539,29 @@ header section .right-box {
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
-  padding-right: 5em;
-  padding-left: 5em;
+  padding-right: 5rem;
+  padding-left: 5rem;
 }
-.reviews footer .footer-left {
+.reviews .footer__left {
   display: flex;
   flex-direction: row;
-  gap: 0.5em;
+  gap: 0.5rem;
 }
-.reviews footer .footer-left i {
+.reviews .footer__left i {
   align-content: center;
   transform: scaleX(-1);
   font-size: 2em;
 }
-.reviews footer .footer-left p {
+.reviews .footer__left p {
   font-size: 1em;
   font-family: "Open Sans", sans-serif;
-  padding-top: 0.5em;
+  padding-top: 0.5rem;
 }
-.reviews footer .footer-right {
+.reviews .footer__right {
   display: flex;
   flex-direction: row;
   align-content: center;
-  font-size: 2em;
+  font-size: 2rem;
 }
 
 .form-page {
