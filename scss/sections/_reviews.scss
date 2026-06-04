@@ -1,22 +1,19 @@
 @use '../partials/colors';
 @use '../partials/fonts';
+@use '../partials/mixins';
 
 .reviews{
-    height: 100vh;
-    width: 100%;
+    @include mixins.full-screen;
+
     background-color: colors.$pink-orange;
 
     display: flex;
     flex-direction: column;
 
     h1{
+        @include mixins.header-center;
+        
         height: 10vh;
-
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        align-items: center;
-
         margin-bottom: 0;
 
         font-family: fonts.$font-display;
@@ -35,73 +32,17 @@
         column-gap: 4rem;
         padding: 4rem   
     }
-    .review-card{
-        width: 40%;
-        height: 40%;
-        border: 2px solid;
-        border-color: white;
-
-        &__body {
-            height: 80%;
-            display: flex;
-        }
-        &__text{
-            width: 80%;
-
-            display: flex;
-            align-items: center;
-            text-align: center;
-            
-            font-family: fonts.$font-body;
-            font-weight: bold;
-            font-style: italic;
-            font-size: 1em;
-            color: colors.$pale-black;
-        }
-        &__quote{
-            width: 10%;
-            display: flex;
-
-            padding: 2rem;
-
-            &--right{
-                justify-content: start;
-                align-items: flex-end;
-            }
-            &--right{
-                justify-content: end;
-            }
-
-        }
-        &__footer {
-            height: 20%;
-
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-end;
-
-            padding: 2rem;
-
-            font-family: fonts.$font-body;
-            font-size: 0.75rem;
-            color: colors.$pale-black;
-        }
-    }
-                   
-    .footer{
+    footer {
+        @include mixins.nav-footer;
+        
         height: 10vh;
         background-color: colors.$light-green;
         color: white;
 
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
         padding-right: 5rem;
         padding-left: 5rem;
 
-
-        &__left{
+        .footer__left{
                     display: flex;
                     flex-direction: row;
                     
@@ -121,13 +62,65 @@
                     }
         }
 
-        &__right{
+        .footer__right{
                     display: flex;
                     flex-direction: row;
                     align-content: center;
 
                     font-size: 2rem;
         }
+    }
+}
 
+.review-card{
+    width: 40%;
+    height: 40%;
+    border: 2px solid;
+    border-color: white;
+
+    &__body {
+        height: 80%;
+        display: flex;
+    }
+    &__text{
+        width: 80%;
+
+        display: flex;
+        align-items: center;
+        text-align: center;
+        
+        font-family: fonts.$font-body;
+        font-weight: bold;
+        font-style: italic;
+        font-size: 1em;
+        color: colors.$pale-black;
+    }
+    &__quote{
+        width: 10%;
+        display: flex;
+
+        padding: 2rem;
+
+        &--right{
+            justify-content: start;
+            align-items: flex-end;
+        }
+        &--right{
+            justify-content: end;
+        }
+
+    }
+    &__footer {
+        height: 20%;
+
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+
+        padding: 2rem;
+
+        font-family: fonts.$font-body;
+        font-size: 0.75rem;
+        color: colors.$pale-black;
     }
 }
